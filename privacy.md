@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: January 22, 2025**
+**Last updated: July 5, 2026**
 
 ## Introduction
 
@@ -10,11 +10,11 @@ TOTP Authenticator ("the App") is committed to protecting your privacy. This Pri
 
 ### What We Do NOT Collect
 
-- We do **not** collect any personal information
+- We do **not** collect any personal information ourselves
 - We do **not** track your usage or behavior
 - We do **not** use analytics services
-- We do **not** share any data with third parties
 - We do **not** have access to your accounts or secrets
+- Your TOTP secrets and account list are **never** shared with anyone, including the advertising network
 
 ### What Stays On Your Device
 
@@ -30,20 +30,21 @@ Your security is our priority:
 
 - All TOTP secrets are encrypted using AES-256-GCM encryption
 - Encryption keys are stored in Android Keystore (hardware-backed when available)
-- No data is transmitted over the internet
+- TOTP secrets, codes and account data are never transmitted over the internet
 - No cloud sync or backup to external servers
 
 ## Permissions
 
 The App requests the following permissions:
 
-| Permission | Purpose |
-|------------|---------|
-| Camera | Scanning QR codes to add accounts |
-| Biometric | Optional app lock feature |
-| Vibrate | Haptic feedback when copying codes |
+| Permission              | Purpose                               |
+| ----------------------- | ------------------------------------- |
+| Camera                  | Scanning QR codes to add accounts     |
+| Biometric               | Optional app lock feature             |
+| Vibrate                 | Haptic feedback when copying codes    |
+| Internet, network state | Loading ads (see "Advertising" below) |
 
-All permissions are optional and the app functions without them.
+Camera, biometric and vibrate permissions are optional and the app functions without them.
 
 ## Data Backup
 
@@ -51,9 +52,24 @@ All permissions are optional and the app functions without them.
 - Your TOTP secrets are never included in device backups
 - You are responsible for keeping backup codes provided by services
 
+## Advertising
+
+The App shows ads served by the **VK Advertising Network (VK Ad SDK / myTarget)** operated by VK (LLC "VK", Russia). To serve and measure ads, the SDK may process:
+
+- Advertising identifier (Google Advertising ID)
+- IP address and approximate (coarse) location derived from it
+- Device information (model, OS version, screen size, language)
+- Basic app information (package name, app version)
+
+**Personalized ads are shown only with your consent.** On first launch the App asks whether you allow personalized ads. If you decline, ads are still shown, but the SDK is instructed not to collect or transmit personal data (`user consent = false`). You can change your choice at any time in **Settings → Personalized ads**.
+
+Your TOTP secrets, one-time codes and account list are never available to the advertising SDK.
+
+For details, see the myTarget privacy policy: https://target.my.com/policy/privacy
+
 ## Third-Party Services
 
-The App does not use any third-party services, analytics, or advertising networks.
+Apart from the advertising network described above, the App does not use any third-party services or analytics.
 
 ## Children's Privacy
 
@@ -73,7 +89,7 @@ If you have questions about this Privacy Policy, please contact us at:
 
 # Политика конфиденциальности
 
-**Последнее обновление: 22 января 2025**
+**Последнее обновление: 5 июля 2026**
 
 ## Введение
 
@@ -83,11 +99,11 @@ TOTP Аутентификатор ("Приложение") заботится о
 
 ### Что мы НЕ собираем
 
-- Мы **не** собираем личную информацию
+- Мы сами **не** собираем личную информацию
 - Мы **не** отслеживаем использование приложения
 - Мы **не** используем сервисы аналитики
-- Мы **не** передаём данные третьим лицам
 - Мы **не** имеем доступа к вашим аккаунтам или секретам
+- Ваши TOTP-секреты и список аккаунтов **никогда** не передаются никому, включая рекламную сеть
 
 ### Что остаётся на вашем устройстве
 
@@ -101,16 +117,32 @@ TOTP Аутентификатор ("Приложение") заботится о
 
 - Все TOTP секреты зашифрованы с помощью AES-256-GCM
 - Ключи шифрования хранятся в Android Keystore
-- Данные не передаются через интернет
+- TOTP-секреты, коды и данные аккаунтов не передаются через интернет
 - Нет синхронизации с облаком
 
 ## Разрешения
 
-| Разрешение | Назначение |
-|------------|------------|
-| Камера | Сканирование QR-кодов |
-| Биометрия | Опциональная блокировка приложения |
-| Вибрация | Обратная связь при копировании кодов |
+| Разрешение               | Назначение                              |
+| ------------------------ | --------------------------------------- |
+| Камера                   | Сканирование QR-кодов                   |
+| Биометрия                | Опциональная блокировка приложения      |
+| Вибрация                 | Обратная связь при копировании кодов    |
+| Интернет, состояние сети | Загрузка рекламы (см. раздел «Реклама») |
+
+## Реклама
+
+Приложение показывает рекламу **Рекламной сети VK (VK Ad SDK / myTarget)**, оператор — ООО «ВК» (Россия). Для показа и учёта рекламы SDK может обрабатывать:
+
+- Рекламный идентификатор (Google Advertising ID)
+- IP-адрес и определяемое по нему примерное местоположение
+- Сведения об устройстве (модель, версия ОС, размер экрана, язык)
+- Базовые сведения о приложении (имя пакета, версия)
+
+**Персонализированная реклама показывается только с вашего согласия.** При первом запуске приложение спрашивает, разрешаете ли вы персонализированную рекламу. При отказе реклама показывается, но SDK получает указание не собирать и не передавать персональные данные. Изменить выбор можно в любой момент: **Настройки → Персонализированная реклама**.
+
+Ваши TOTP-секреты, одноразовые коды и список аккаунтов рекламному SDK недоступны.
+
+Подробнее — в политике конфиденциальности myTarget: https://target.my.com/policy/privacy
 
 ## Резервное копирование
 
